@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="Sign-Language-Identifier — Project Banner" />
+</p>
+
 # Sign Language Identifier
 
 ## Detailed Summary
